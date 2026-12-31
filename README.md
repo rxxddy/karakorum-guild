@@ -15,12 +15,16 @@
 
 Apply at [karakorum.dev/sell/apply](https://karakorum.dev/sell/apply/). Sellers are reviewed by a person.
 
+![Live demo on a real Odoo database](media/demo.jpg)
+
 ## For companies using Odoo
 
 - Modules reviewed by a person, not only by a script.
 - Try before you buy with a live demo, where available.
 - One payment, every future version included.
 - A refund window defined in the [buyer terms](https://karakorum.dev/terms/buyers/).
+
+![A module in Odoo](media/odoo.jpg)
 
 ## Where it runs
 
