@@ -1,5 +1,7 @@
 # Artificers' Guild of Karakorum
 
+![Artificers' Guild of Karakorum](media/banner.png)
+
 [karakorum.dev](https://karakorum.dev) is a European marketplace for Odoo modules and desktop apps, run from Italy and hosted in the EU.
 
 ## For module authors
